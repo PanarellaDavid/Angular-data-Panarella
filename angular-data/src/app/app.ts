@@ -11,4 +11,7 @@ import { UserItem } from './user-item/user-item';
 })
 export class App {
   protected readonly title = signal('angular-data');
+  constructor(){
+    console.log('creato app');
+  }
 }
